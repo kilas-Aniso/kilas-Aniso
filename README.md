@@ -1,6 +1,10 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=190&section=header&text=Aniso%20Kilas&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20AI%20%40%20Queen's&descSize=18&descAlignY=58" width="100%"/>
 
 <p align="center">
+  <img src="assets/avatar.gif" width="180" alt="Aniso Kilas"/>
+</p>
+
+<p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=I+build+software+that+runs+in+production;Python+%C2%B7+data+pipelines+%C2%B7+ML;Open+to+Summer+2027+SWE+%2F+AI+internships" alt="Typing SVG"/></a>
 </p>
 
@@ -13,7 +17,7 @@ Computing (**AI specialization**) student at **Queen's University**. Two terms a
 
 ---
 
-### 🚀 Flagship: [InternshipWatch](https://kilas-aniso.github.io/internshipwatch)
+### 🚀 Flagship: [InternshipWatch](https://kilas-aniso.github.io/InternshipWatch/)
 
 <p>
   <img src="https://img.shields.io/badge/status-live-2ea44f?style=flat-square"/>
