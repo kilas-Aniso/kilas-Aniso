@@ -29,14 +29,6 @@ Computing (**AI specialization**) student at **Queen's University**. Two terms a
 
 Hourly service that scans Greenhouse, Lever, Ashby and Workday boards and emails new Canadian CS internships to students. Cross-source dedup in SQLite, location and freshness filters, health checks and a restart watchdog. Built with a multi-agent workflow in Claude Code.
 
-### 🏥 Production work @ QHS IT *(private repos)*
-
-| Feature | Impact |
-|---|---|
-| **Adjunct Reappointment module** | Months-long manual process → **hours**, via automated PDFs + scheduled emails |
-| **Preceptor Appointments** | End-to-end workflow with approvals across **5 roles**, automated notifications, PDF letters |
-| **PHP 8.3 upgrade** | Helped migrate the Common Credentialing System; fixed numerous bugs |
-
 ### 🛠 Stack
 
 <p>
